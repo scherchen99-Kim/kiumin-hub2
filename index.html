@@ -705,6 +705,11 @@ document.addEventListener('DOMContentLoaded',function(){
 <style id="copy-left">
 /* 11/30 형: 판(칸) 안의 글자는 왼쪽 정렬. 아래 메인 카피는 가운데 그대로 */
 .np{text-align:left}
+/* 11/30 형: 판 글자가 옆으로 퍼져 보여서, 판 각도는 그대로 두고 글자 폭만 좁힘 */
+@media (min-width:961px){
+  .np .np-k,.np strong,.np .np-d{display:block;transform:scaleX(.84);transform-origin:0 0;width:calc(100% / .84)}
+  .np .np-k{letter-spacing:.1em}
+}
 @media (min-width:961px){.hub .hub-grid{translate:0 -30px}}
 @media (min-width:961px){.hub h1 .h1-br{display:none}}   /* 11/30 형: 메인 카피 한 줄로 */   /* 11/30 형: 그림+메인 카피 전체 30px 위로 */
 </style>
